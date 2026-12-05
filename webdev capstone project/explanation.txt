@@ -1,0 +1,1 @@
+My project is Foodie, a simple and responsive food delivery website developed using HTML5 and CSS3. It includes a navigation bar, food categories, featured restaurants, special offers, customer reviews, and a contact form. I have used CSS Flexbox, Grid, hover effects, and media queries to make the website attractive and responsive on different screen sizes.

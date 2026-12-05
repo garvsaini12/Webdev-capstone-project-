@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Foodie</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h2>Delicious Food,<br>Delivered to You!</h2>
+                <p>Order your favourite food from the best restaurants
+                   and enjoy fresh meals at your doorstep.</p>
+                <a href="#restaurants" class="btn">Order Now</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                     alt="Fresh and delicious food">
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories" id="categories">
+            <h2>Browse by Category</h2>
+
+            <div class="category-container">
+                <article class="category">
+                    <h3>🍕 Pizza</h3>
+                </article>
+
+                <article class="category">
+                    <h3>🍔 Burgers</h3>
+                </article>
+
+                <article class="category">
+                    <h3>🍣 Sushi</h3>
+                </article>
+
+                <article class="category">
+                    <h3>🍛 Indian</h3>
+                </article>
+
+                <article class="category">
+                    <h3>🍜 Chinese</h3>
+                </article>
+
+                <article class="category">
+                    <h3>🍰 Desserts</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Restaurants -->
+        <section class="restaurants" id="restaurants">
+            <h2>Featured Restaurants</h2>
+
+            <div class="restaurant-container">
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-157 pizza?auto=format&fit=crop&w=600&q=80"
+                         alt="Pizza">
+                    <h3>Pizza Palace</h3>
+                    <p>Delicious cheesy pizzas</p>
+                    <p class="rating">⭐ 4.5</p>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                         alt="Burger">
+                    <h3>Burger Hub</h3>
+                    <p>Fresh and tasty burgers</p>
+                    <p class="rating">⭐ 4.4</p>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80"
+                         alt="Sushi">
+                    <h3>Sushi World</h3>
+                    <p>Fresh Japanese cuisine</p>
+                    <p class="rating">⭐ 4.7</p>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80"
+                         alt="Indian food">
+                    <h3>Spice Route</h3>
+                    <p>Authentic Indian food</p>
+                    <p class="rating">⭐ 4.6</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Offers -->
+        <section class="offers" id="offers">
+            <h2>Special Offers</h2>
+
+            <div class="offer-container">
+                <article class="offer-card">
+                    <h3>🎉 20% OFF</h3>
+                    <p>Get 20% off on your first order!</p>
+                </article>
+
+                <article class="offer-card">
+                    <h3>🚚 Free Delivery</h3>
+                    <p>Free delivery on orders above ₹299.</p>
+                </article>
+
+                <article class="offer-card">
+                    <h3>🍔 Buy 1 Get 1</h3>
+                    <p>Buy one burger and get one free.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="reviews">
+            <h2>What Our Customers Say</h2>
+
+            <div class="review-container">
+                <article class="review-card">
+                    <p>"Amazing food and fast delivery!"</p>
+                    <h4>- Rahul</h4>
+                </article>
+
+                <article class="review-card">
+                    <p>"Great restaurants and tasty meals."</p>
+                    <h4>- Priya</h4>
+                </article>
+
+                <article class="review-card">
+                    <p>"Very easy to use and great service."</p>
+                    <h4>- Aman</h4>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Write your message" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Foodie. All rights reserved.</p>
+        <p>Made with ❤️ for food lovers</p>
+    </footer>
+
+</body>
+</html>
